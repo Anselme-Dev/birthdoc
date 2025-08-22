@@ -1,0 +1,101 @@
+body {
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+#wix-form-container {
+    background: #fff;
+    border-radius: 32px;
+    box-shadow: 0 8px 32px rgba(45,127,94,0.18);
+    padding: 40px 32px 32px 32px;
+    backdrop-filter: blur(8px) saturate(180%);
+    max-width: 520px;
+    width: 100%;
+    margin: auto;
+    position: relative;
+    animation: fadeIn 1s ease;
+}
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#wix-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+#wix-form h2 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #3498db;
+    margin-bottom: 18px;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(45,127,94,0.08);
+}
+
+.wix-field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.wix-field label {
+    font-size: 1.08rem;
+    color: #3498db;
+    margin-bottom: 7px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.wix-field input[type="text"],
+.wix-field input[type="date"] {
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 16px;
+    background: #fff;
+    font-size: 1.08rem;
+    transition: box-shadow 0.25s;
+    outline: none;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(45,127,94,0.07);
+    color: #3498db;
+}
+
+.wix-field input:focus {
+    box-shadow: 0 0 0 2px #3498db;
+}
+
+.wix-btn {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 14px 0;
+    font-size: 1.45rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 16px rgba(45,127,94,0.16);
+    margin-top: 20px;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    letter-spacing: 0.7px;
+    outline: none;
+    width: 80%;
+    align-self: center;
+    display: block;
+}
+.wix-btn:hover {
+    background: #217dbb;
+    color: #fff;
+    box-shadow: 0 4px 18px rgba(45,127,94,0.18);
+}

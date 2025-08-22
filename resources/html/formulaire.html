@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/wix-form.css">
+    <title>Formulaire d'enregistrement</title>
+</head>
+<body>
+    <div id="wix-form-container">
+        <form id="wix-form" >
+            <h2>Formulaire d'enregistrement</h2>
+            <div class="wix-field">
+                <label for="nom">Nom de l'enfant</label>
+                <input type="text" name="nom" id="nom" placeholder=" Nom" required>
+            </div>
+            <div class="wix-field">
+                <label for="prenom">Prénom de l'enfant</label>
+                <input type="text" name="prenom" id="prenom" placeholder=" Prénom" required>
+            </div>
+            <div class="wix-field">
+                <label>Sexe de l'enfant</label>
+                <input type="radio" id="sexe_m" name="sexe" value="Masculin" required>
+                <label for="sexe_m">Masculin</label>
+                <input type="radio" id="sexe_f" name="sexe" value="Féminin">
+                <label for="sexe_f">Féminin</label>
+            </div>
+            <div class="wix-field">
+                <label for="date_naissance">Sa date de naissance</label>
+                <input type="date" name="date_naissance" id="date_naissance" required>
+            </div>
+            <div class="wix-field">
+                <label for="lieu_naissance">Lieu de naissance</label>
+                <input type="text" name="lieu_naissance" id="lieu_naissance" placeholder="Lieu de naissance" required>
+            </div>
+            <div class="wix-field">
+                <label for="nom_pere">Nom du père</label>
+                <input type="text" name="nom_pere" id="nom_pere" placeholder="Père" required>
+            </div>
+            <div class="wix-field">
+                <label for="date_naissance_pere">Né le</label>
+                <input type="date" name="date_naissance_pere" id="date_naissance_pere" required>
+            </div>
+            <div class="wix-field">
+                <label for="lieu_naissance_pere">À</label>
+                <input type="text" name="lieu_naissance_pere" id="lieu_naissance_pere" placeholder="Lieu de naissance" required>
+            </div>
+            <div class="wix-field">
+                <label for="domicile_pere">Domicilié à</label>
+                <input type="text" name="domicile_pere" id="domicile_pere" placeholder="Domicile" required>
+            </div>
+            <div class="wix-field">
+                <label for="profession_pere">Profession</label>
+                <input type="text" name="profession_pere" id="profession_pere" placeholder="Profession" required>
+            </div>
+            <div class="wix-field">
+                <label for="nom_mere">Nom de la mère</label>
+                <input type="text" name="nom_mere" id="nom_mere" placeholder="Mère" required>
+            </div>
+            <div class="wix-field">
+                <label for="date_naissance_mere">Née le</label>
+                <input type="date" name="date_naissance_mere" id="date_naissance_mere" required>
+            </div>
+            <div class="wix-field">
+                <label for="lieu_naissance_mere">À</label>
+                <input type="text" name="lieu_naissance_mere" id="lieu_naissance_mere" placeholder="Lieu de naissance" required>
+            </div>
+            <div class="wix-field">
+                <label for="domicile_mere">Domiciliée à</label>
+                <input type="text" name="domicile_mere" id="domicile_mere" placeholder="Domicile" required>
+            </div>
+            <div class="wix-field">
+                <label for="profession_mere">Profession</label>
+                <input type="text" name="profession_mere" id="profession_mere" placeholder="Profession" required>
+            </div>
+            <button type="submit" class="wix-btn">Créer</button>
+        </form>
+    </div>
+</body>
+<script src="../js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</html>
